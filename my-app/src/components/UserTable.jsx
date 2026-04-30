@@ -54,10 +54,7 @@ export default function UserTable({ users }) {
             >
               <b>Details</b>
             </TableCell>
-            <TableCell
-              sx={{ color: "white", fontWeight: "bold" }}
-              align="right"
-            >
+            <TableCell align="right">
               <b>Delete</b>
             </TableCell>
           </TableRow>
