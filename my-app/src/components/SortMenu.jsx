@@ -5,7 +5,7 @@ export default function SortMenu({ sortBy, order, onChange }) {
   };
 
   return (
-    <div className="flex gap-3 items-center">
+    <div className="flex gap-3 hitems-center">
       <FormControl sx={{ minWidth: 150 }}>
         <InputLabel id="sort-by-label">Sort By</InputLabel>
         <Select
